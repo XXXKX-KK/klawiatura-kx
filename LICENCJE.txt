@@ -1,0 +1,46 @@
+Klawiatura KX: źródła danych językowych i ich licencje
+
+Pliki pl_words.txt, pl_pairs.bin i pl_forms.bin w aplikacji powstały z danych wymienionych niżej
+i są udostępnione na licencji CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/deed.pl
+
+1. wordfreq (Robyn Speer), https://github.com/rspeer/wordfreq
+   Częstości słów. Licencja CC BY-SA 4.0. Zmiany: wybór słów polskich, inna skala, dopisane słowa potoczne.
+
+2. ParaCrawl 9, https://paracrawl.eu
+   Następstwa słów. Licencja CC0.
+
+3. top-open-subtitles-sentences (orgtre), https://github.com/orgtre/top-open-subtitles-sentences
+   Częste słowa i zdania z napisów filmowych. Dane ze zbioru OpenSubtitles 2018 z OPUS,
+   https://opus.nlpl.eu, który powstał z https://www.opensubtitles.org
+
+4. Morfologik / PoliMorf, https://github.com/morfologik/morfologik-stemming
+   Odmiana polskich słów. Licencja:
+
+Morfologik
+
+VERSION: 2.1 PoliMorf
+BUILD:   2016-02-13 19:37:50+01:00
+GIT:     6e63b53
+
+Copyright (c) 2016, Marcin Miłkowski
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met: 
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer. 
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution. 
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

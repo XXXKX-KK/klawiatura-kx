@@ -1,11 +1,12 @@
 {
-  "kod": 10,
-  "nazwa": "1.1",
-  "plik": "klawiatura-kx-1.1-10.apk",
-  "sha256": "dd131be646e47ab22dd0a1bfac1a5ad1c9c7c1efc22ad9c20c12e5663c2b37c3",
+  "kod": 15,
+  "nazwa": "1.2",
+  "plik": "klawiatura-kx-1.2-15.apk",
+  "sha256": "431bb286770ff98c8ca5862b2711e38d28d01639a62a3da626f543ba6f03a24d",
   "zmiany": [
-    "Przecinek przy spacji zamiast buźki",
-    "Aktualizacje w aplikacji",
-    "Nowa nazwa i ikona KX"
+    "Nowe poprawianie słów: dopisuje ogonki i naprawia literówki, patrząc na sąsiednie słowa",
+    "Lepsze podpowiedzi następnego słowa",
+    "Rozdziela sklejone słowa, np. „niewiem” i „wsumie”",
+    "Poprawia też w aplikacjach, w których wcześniej przestawało"
   ]
 }
