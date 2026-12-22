@@ -9,9 +9,9 @@ i są udostępnione na licencji CC BY-SA 4.0: https://creativecommons.org/licens
 2. ParaCrawl 9, https://paracrawl.eu
    Następstwa słów. Licencja CC0.
 
-3. top-open-subtitles-sentences (orgtre), https://github.com/orgtre/top-open-subtitles-sentences
-   Częste słowa i zdania z napisów filmowych. Dane ze zbioru OpenSubtitles 2018 z OPUS,
-   https://opus.nlpl.eu, który powstał z https://www.opensubtitles.org
+3. OpenSubtitles 2018 z OPUS, https://opus.nlpl.eu/OpenSubtitles-v2018.php
+   Częstości i następstwa słów z polskich napisów do filmów. Zbiór powstał z https://www.opensubtitles.org
+   P. Lison, J. Tiedemann: OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles, LREC 2016.
 
 4. Morfologik / PoliMorf, https://github.com/morfologik/morfologik-stemming
    Odmiana polskich słów. Licencja:
