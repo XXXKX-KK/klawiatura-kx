@@ -113,7 +113,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-7. Kotlin (JetBrains), https://kotlinlang.org i AndroidX (The Android Open Source Project), https://developer.android.com/jetpack/androidx
+7. Tłumacz: Google ML Kit (translate, language-id, common), https://developers.google.com/ml-kit
+   Tłumaczenie i rozpoznawanie języka w telefonie. Warunki: https://developers.google.com/ml-kit/terms
+   Usługi Google Play (play-services-base, basement, tasks): https://developer.android.com/studio/terms
+   Otwarte biblioteki wewnątrz tłumacza i ich licencje: plik LICENCJE-tlumacz.txt
+
+8. Kotlin i kotlinx.coroutines (JetBrains), https://kotlinlang.org; AndroidX, Google DataTransport, Firebase Components
+   i Encoders, Guava (Google), https://developer.android.com/jetpack/androidx; OkHttp i Okio (Square),
+   https://square.github.io/okhttp; javax.inject (The JSR-330 Expert Group)
    Biblioteki, z których korzysta aplikacja. Bez zmian. Licencja Apache 2.0:
 
                                  Apache License

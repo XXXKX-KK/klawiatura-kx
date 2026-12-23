@@ -1,14 +1,11 @@
 {
-  "kod": 25,
-  "nazwa": "1.5",
-  "plik": "klawiatura-kx-1.5-25.apk",
-  "sha256": "d83218c9f966118fbd6edd93c0e66538e8160581126c89723556754506b4747f",
+  "kod": 34,
+  "nazwa": "1.6",
+  "plik": "klawiatura-kx-1.6-34.apk",
+  "sha256": "361fd9dc2ac609409af8d26bcbcec30908b6832a7c8ad6e99ad1988233735fda",
   "zmiany": [
-    "Trzy kropki: menu z przyciskami, które można przeciągać na pasek",
-    "Trzy kropki w trakcie pisania: więcej podpowiedzi",
-    "Dyktowanie: mikrofon jest w menu pod trzema kropkami",
-    "Nowe ustawienia pod zębatką, także rozmiar klawiatury i liter",
-    "Klawiatura jednoręczna",
-    "Loginy na pasku, jeśli telefon je podaje"
+    "Tłumacz nad klawiszami: piszesz po polsku, a w wiadomości od razu wchodzi tłumaczenie",
+    "59 języków, każdy pobierasz raz i działa bez internetu",
+    "Lepsze poprawianie słów pisanych bez ogonków"
   ]
 }
