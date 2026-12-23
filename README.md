@@ -2,7 +2,7 @@
 
 Polska klawiatura na Androida. Tu jest tylko gotowy plik do instalacji.
 
-**[Pobierz wersję 1.4](klawiatura-kx-1.4-21.apk?raw=true)**
+**[Pobierz wersję 1.5](klawiatura-kx-1.5-25.apk?raw=true)**
 
 Otwórz pobrany plik na telefonie i zezwól na instalację. Następne wersje pobierzesz w aplikacji: Aktualizacje → Aktualizuj.
 

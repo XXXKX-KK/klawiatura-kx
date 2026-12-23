@@ -1,12 +1,14 @@
 {
-  "kod": 21,
-  "nazwa": "1.4",
-  "plik": "klawiatura-kx-1.4-21.apk",
-  "sha256": "34637317862b35f1fe4899095ccb03500503878fe24d5291d585835028281106",
+  "kod": 25,
+  "nazwa": "1.5",
+  "plik": "klawiatura-kx-1.5-25.apk",
+  "sha256": "d83218c9f966118fbd6edd93c0e66538e8160581126c89723556754506b4747f",
   "zmiany": [
-    "Emotki: ostatnio używane, kategorie, szukanie po polsku i buźki z liter",
-    "Przytrzymaj emotkę z niebieską kropką, żeby wybrać kolor skóry",
-    "Schowek: skopiowany tekst od razu czeka na pasku, wklejasz go jednym stuknięciem",
-    "40 ostatnio skopiowanych tekstów, a przypięte zostają na stałe"
+    "Trzy kropki: menu z przyciskami, które można przeciągać na pasek",
+    "Trzy kropki w trakcie pisania: więcej podpowiedzi",
+    "Dyktowanie: mikrofon jest w menu pod trzema kropkami",
+    "Nowe ustawienia pod zębatką, także rozmiar klawiatury i liter",
+    "Klawiatura jednoręczna",
+    "Loginy na pasku, jeśli telefon je podaje"
   ]
 }
