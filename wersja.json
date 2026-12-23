@@ -1,11 +1,13 @@
 {
-  "kod": 34,
-  "nazwa": "1.6",
-  "plik": "klawiatura-kx-1.6-34.apk",
-  "sha256": "361fd9dc2ac609409af8d26bcbcec30908b6832a7c8ad6e99ad1988233735fda",
+  "kod": 40,
+  "nazwa": "1.7",
+  "plik": "klawiatura-kx-1.7-40.apk",
+  "sha256": "7f80d9796c4f8c7f53f8317ed2aa0732d82e2402ff5aa6602ca58e6ebc778ed8",
   "zmiany": [
-    "Tłumacz nad klawiszami: piszesz po polsku, a w wiadomości od razu wchodzi tłumaczenie",
-    "59 języków, każdy pobierasz raz i działa bez internetu",
-    "Lepsze poprawianie słów pisanych bez ogonków"
+    "Dżingle i zdjęcia: trzy nowe przyciski w menu z trzech kropek",
+    "Dżingla można posłuchać i wysłać, a zdjęcie wkleja się do wiadomości jednym stuknięciem",
+    "Dodawanie własnych nagrań i zdjęć, zmiana nazwy, kolejność, szukanie po słowach",
+    "„Dodaj do klawiatury” po stuknięciu Udostępnij w innej aplikacji",
+    "Wczytywanie paczki i zapis kopii w ustawieniach"
   ]
 }
