@@ -1,13 +1,12 @@
 {
-  "kod": 40,
-  "nazwa": "1.7",
-  "plik": "klawiatura-kx-1.7-40.apk",
-  "sha256": "7f80d9796c4f8c7f53f8317ed2aa0732d82e2402ff5aa6602ca58e6ebc778ed8",
+  "kod": 44,
+  "nazwa": "1.8",
+  "plik": "klawiatura-kx-1.8-44.apk",
+  "sha256": "e789202cf338b8a1c4a21eb0c8468b3db199139fa656ecccc6e4532d65c491cc",
   "zmiany": [
-    "Dżingle i zdjęcia: trzy nowe przyciski w menu z trzech kropek",
-    "Dżingla można posłuchać i wysłać, a zdjęcie wkleja się do wiadomości jednym stuknięciem",
-    "Dodawanie własnych nagrań i zdjęć, zmiana nazwy, kolejność, szukanie po słowach",
-    "„Dodaj do klawiatury” po stuknięciu Udostępnij w innej aplikacji",
-    "Wczytywanie paczki i zapis kopii w ustawieniach"
+    "Dżingiel z filmu: wybierasz film, zaznaczasz kawałek i gotowe",
+    "Emotki, dżingle i zdjęcia rosną na duży ekran",
+    "Nowy wygląd dżingli, wszędzie ta sama wielkość liter",
+    "Zdjęcia same dopasowują się do aplikacji, więc częściej idą od razu do rozmowy"
   ]
 }
