@@ -1,11 +1,12 @@
 {
-  "kod": 48,
-  "nazwa": "1.9.1",
-  "plik": "klawiatura-kx-1.9.1-48.apk",
-  "sha256": "3a20727921f2d76c425a1853a55d6848283fa386ec0964b918c693f8ff0c9a23",
+  "kod": 49,
+  "nazwa": "1.10",
+  "plik": "klawiatura-kx-1.10-49.apk",
+  "sha256": "9c321de83927abf521f615e488ef484b702f34e55e43972bb210bc1e8235755f",
   "zmiany": [
-    "Niebieskie strzałki zmieniają tylko początek i koniec: kreska stoi, a dźwięk ani się nie rusza, ani sam nie włącza",
-    "Plus i minus zmieniają czas o jeden na ostatniej cyfrze, a przytrzymane idą dalej",
-    "Przycisk „Posłuchaj dżingla” pokazuje, od której do której sekundy zagra i ile to trwa"
+    "Dymek ze skopiowanym tekstem jest na środku paska, a w środku płyną kolory, jak na Samsungu",
+    "Skopiowane zdjęcie wkleisz z paska jednym stuknięciem, a 10 ostatnich czeka w Schowku",
+    "Nowy zrzut ekranu też wskakuje na pasek; włączysz to w Ustawieniach, w Schowku",
+    "W Ustawieniach, w Schowku, jest klikalny podgląd dymka: barwa, siła i ruch"
   ]
 }
