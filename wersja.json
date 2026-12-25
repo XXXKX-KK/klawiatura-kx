@@ -1,12 +1,12 @@
 {
-  "kod": 53,
-  "nazwa": "1.11",
-  "plik": "klawiatura-kx-1.11-53.apk",
-  "sha256": "7a204230b3c0eb4306b0e4563efdfa5ed91eb7bfd4c10a4622cce94f3a0bbc82",
+  "kod": 58,
+  "nazwa": "1.12",
+  "plik": "klawiatura-kx-1.12-58.apk",
+  "sha256": "9a46ce203f0c0a468e92a80a6e097ccb9c5333b00287516e7efb4b5ca89821b5",
   "zmiany": [
-    "Nowy ekran „Wygląd klawiatury” w ustawieniach, w części „Styl i układ”: 12 gotowych motywów i Twoje własne.",
-    "Zmienisz kolory, tło, kształt klawiszy, krój liter, efekty po stuknięciu, dźwięk i ślad palca, a także każdy klawisz osobno.",
-    "Tłem może być Twoje zdjęcie. Zostaje tylko w telefonie.",
-    "Dopóki nic nie zmienisz, klawiatura wygląda tak samo jak dotąd."
+    "Nowy ekran „Układ” w „Wygląd klawiatury”: przesuwasz, poszerzasz, dodajesz i usuwasz klawisze. Klawisz może też wpisywać całe słowo albo otwierać emotki, schowek czy dyktowanie.",
+    "Nowy ekran „Gesty”: przesunięcie dwoma palcami po klawiszach w lewo cofa, a w prawo ponawia. Każdy gest ustawisz po swojemu, także trzema palcami.",
+    "W „Więcej opcji pisania” wybierzesz, jak chętnie klawiatura ma poprawiać słowa i czy kasowanie ma przyspieszać.",
+    "Poza gestem dwoma palcami wszystko działa jak dotąd, dopóki czegoś nie zmienisz."
   ]
 }
