@@ -1,12 +1,11 @@
 {
-  "kod": 46,
-  "nazwa": "1.9",
-  "plik": "klawiatura-kx-1.9-46.apk",
-  "sha256": "4103073163f9be6f79d755143a3a60681ab788c3ddfa9d46aff921abe0511526",
+  "kod": 48,
+  "nazwa": "1.9.1",
+  "plik": "klawiatura-kx-1.9.1-48.apk",
+  "sha256": "3a20727921f2d76c425a1853a55d6848283fa386ec0964b918c693f8ff0c9a23",
   "zmiany": [
-    "Przycinanie dżingli od nowa: białą kreskę przesuwasz palcem w przód i w tył, także gdy gra",
-    "Stukasz w czas początku albo końca i wpisujesz go ręcznie",
-    "Przybliżanie dwoma palcami, przyciski „Zacznij tu” i „Skończ tu”, cofanie zmian",
-    "Przycinanie dżingli, które już masz: przytrzymaj dżingiel i wybierz „Przytnij”"
+    "Niebieskie strzałki zmieniają tylko początek i koniec: kreska stoi, a dźwięk ani się nie rusza, ani sam nie włącza",
+    "Plus i minus zmieniają czas o jeden na ostatniej cyfrze, a przytrzymane idą dalej",
+    "Przycisk „Posłuchaj dżingla” pokazuje, od której do której sekundy zagra i ile to trwa"
   ]
 }
