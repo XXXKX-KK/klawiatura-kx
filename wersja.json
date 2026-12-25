@@ -1,12 +1,12 @@
 {
-  "kod": 44,
-  "nazwa": "1.8",
-  "plik": "klawiatura-kx-1.8-44.apk",
-  "sha256": "e789202cf338b8a1c4a21eb0c8468b3db199139fa656ecccc6e4532d65c491cc",
+  "kod": 46,
+  "nazwa": "1.9",
+  "plik": "klawiatura-kx-1.9-46.apk",
+  "sha256": "4103073163f9be6f79d755143a3a60681ab788c3ddfa9d46aff921abe0511526",
   "zmiany": [
-    "Dżingiel z filmu: wybierasz film, zaznaczasz kawałek i gotowe",
-    "Emotki, dżingle i zdjęcia rosną na duży ekran",
-    "Nowy wygląd dżingli, wszędzie ta sama wielkość liter",
-    "Zdjęcia same dopasowują się do aplikacji, więc częściej idą od razu do rozmowy"
+    "Przycinanie dżingli od nowa: białą kreskę przesuwasz palcem w przód i w tył, także gdy gra",
+    "Stukasz w czas początku albo końca i wpisujesz go ręcznie",
+    "Przybliżanie dwoma palcami, przyciski „Zacznij tu” i „Skończ tu”, cofanie zmian",
+    "Przycinanie dżingli, które już masz: przytrzymaj dżingiel i wybierz „Przytnij”"
   ]
 }
