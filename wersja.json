@@ -1,12 +1,12 @@
 {
-  "kod": 49,
-  "nazwa": "1.10",
-  "plik": "klawiatura-kx-1.10-49.apk",
-  "sha256": "9c321de83927abf521f615e488ef484b702f34e55e43972bb210bc1e8235755f",
+  "kod": 53,
+  "nazwa": "1.11",
+  "plik": "klawiatura-kx-1.11-53.apk",
+  "sha256": "7a204230b3c0eb4306b0e4563efdfa5ed91eb7bfd4c10a4622cce94f3a0bbc82",
   "zmiany": [
-    "Dymek ze skopiowanym tekstem jest na środku paska, a w środku płyną kolory, jak na Samsungu",
-    "Skopiowane zdjęcie wkleisz z paska jednym stuknięciem, a 10 ostatnich czeka w Schowku",
-    "Nowy zrzut ekranu też wskakuje na pasek; włączysz to w Ustawieniach, w Schowku",
-    "W Ustawieniach, w Schowku, jest klikalny podgląd dymka: barwa, siła i ruch"
+    "Nowy ekran „Wygląd klawiatury” w ustawieniach, w części „Styl i układ”: 12 gotowych motywów i Twoje własne.",
+    "Zmienisz kolory, tło, kształt klawiszy, krój liter, efekty po stuknięciu, dźwięk i ślad palca, a także każdy klawisz osobno.",
+    "Tłem może być Twoje zdjęcie. Zostaje tylko w telefonie.",
+    "Dopóki nic nie zmienisz, klawiatura wygląda tak samo jak dotąd."
   ]
 }
