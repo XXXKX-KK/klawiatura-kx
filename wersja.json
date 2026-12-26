@@ -1,14 +1,10 @@
 {
-  "kod": 65,
-  "nazwa": "1.14",
-  "plik": "klawiatura-kx-1.14-65.apk",
-  "sha256": "152b436f22e429bce0f15a9a74dd9ce77f5fdd2f833579e27f3535c312cbb78d",
+  "kod": 66,
+  "nazwa": "1.15",
+  "plik": "klawiatura-kx-1.15-66.apk",
+  "sha256": "48d35fe16b4e5fd62ab683e674115a0e8b28962f20c787172a342b0969a153df",
   "zmiany": [
-    "„xd” zmienia się w „XD”, tak samo NFZ, GPS i inne skróty. Wolisz małe? Skasuj zaraz po zmianie, a zapamięta.",
-    "Zapamiętuje, jak piszesz: wielkie litery, nazwiska i swoje zwroty.",
-    "Nowy ekran „Moje słowa”: widać, czego się nauczyła, można dodać i skasować słowo.",
-    "Można wczytać słownik osobisty z Gboarda.",
-    "„Myślę ze” dalej poprawia się na „że”, nawet gdy często piszesz „ze”.",
-    "Klawiatura nie staje za nisko tuż po aktualizacji."
+    "Przełączniki w ustawieniach są szklane, jak w iOS 27, w naszym niebieskim.",
+    "Przełącznik można też przeciągnąć palcem."
   ]
 }
