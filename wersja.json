@@ -1,12 +1,12 @@
 {
-  "kod": 58,
-  "nazwa": "1.12",
-  "plik": "klawiatura-kx-1.12-58.apk",
-  "sha256": "9a46ce203f0c0a468e92a80a6e097ccb9c5333b00287516e7efb4b5ca89821b5",
+  "kod": 61,
+  "nazwa": "1.13",
+  "plik": "klawiatura-kx-1.13-61.apk",
+  "sha256": "f8962b78431cf2d621df57280e7a565a27711464e7bdc61c22b45bf76f321a6c",
   "zmiany": [
-    "Nowy ekran „Układ” w „Wygląd klawiatury”: przesuwasz, poszerzasz, dodajesz i usuwasz klawisze. Klawisz może też wpisywać całe słowo albo otwierać emotki, schowek czy dyktowanie.",
-    "Nowy ekran „Gesty”: przesunięcie dwoma palcami po klawiszach w lewo cofa, a w prawo ponawia. Każdy gest ustawisz po swojemu, także trzema palcami.",
-    "W „Więcej opcji pisania” wybierzesz, jak chętnie klawiatura ma poprawiać słowa i czy kasowanie ma przyspieszać.",
-    "Poza gestem dwoma palcami wszystko działa jak dotąd, dopóki czegoś nie zmienisz."
+    "Nowy ekran „Rozmiar”: przeciągasz niebieskie uchwyty i klawiatura robi się wyższa, niższa albo węższa. Kółkiem na środku ustawisz ją wyżej albo z boku, a „Resetuj” przywraca zwykły rozmiar.",
+    "Poprawione tworzenie motywu: przewinięta lista kolorów, kształtów i efektów nie zakrywa już klawiatury ani przycisków.",
+    "W ustawieniach schowka przycisk nazywa się po prostu „Delikatnie”, a wielkość liter ma własny wiersz.",
+    "Klawisze zostają na swoich miejscach, dopóki nie zmienisz rozmiaru."
   ]
 }
