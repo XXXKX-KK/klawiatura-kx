@@ -1,10 +1,13 @@
 {
-  "kod": 66,
-  "nazwa": "1.15",
-  "plik": "klawiatura-kx-1.15-66.apk",
-  "sha256": "48d35fe16b4e5fd62ab683e674115a0e8b28962f20c787172a342b0969a153df",
+  "kod": 68,
+  "nazwa": "1.16",
+  "plik": "klawiatura-kx-1.16-68.apk",
+  "sha256": "feca099627343dd26f0e6c9c183dd0a874cfeb74718f96b60fb105ef98401a71",
   "zmiany": [
-    "Przełączniki w ustawieniach są szklane, jak w iOS 27, w naszym niebieskim.",
-    "Przełącznik można też przeciągnąć palcem."
+    "Same cyfry: w polach na liczbę, kod BLIK, PIN, telefon i datę klawiatura od razu otwiera się z dużymi cyframi, a w zwykłych polach z literami.",
+    "Klawisz „.-”: jedno stuknięcie to kropka, dwa szybkie to minus.",
+    "Rozmiar w procentach: suwaki, plus i minus, a po stuknięciu w procent wpisujesz liczbę.",
+    "Przy przeciąganiu ramki nad klawiaturą widać, ile to procent.",
+    "Szklane przełączniki z wersji 1.15 zostają."
   ]
 }
