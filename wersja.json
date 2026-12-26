@@ -1,9 +1,9 @@
 {
-  "kod": 69,
-  "nazwa": "1.16.1",
-  "plik": "klawiatura-kx-1.16.1-69.apk",
-  "sha256": "0b1da8b3d2111a8aaa9bfd343885ae2a504a63e7bf2d6a5a2340ca1024bf5b7c",
+  "kod": 70,
+  "nazwa": "1.16.2",
+  "plik": "klawiatura-kx-1.16.2-70.apk",
+  "sha256": "76d6197ed4e87c2a81e6049afc024ff9ee4ffce222d84f7320e232014a3dea0a",
   "zmiany": [
-    "Przełączniki w ustawieniach mają znowu dawny rozmiar. Szkło po dotknięciu i przeciąganie zostają."
+    "Szkło przełącznika jest mniejsze i proporcjonalne: przy przełączaniu nie zasłania już całego przełącznika."
   ]
 }
