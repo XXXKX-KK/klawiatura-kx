@@ -1,13 +1,9 @@
 {
-  "kod": 68,
-  "nazwa": "1.16",
-  "plik": "klawiatura-kx-1.16-68.apk",
-  "sha256": "feca099627343dd26f0e6c9c183dd0a874cfeb74718f96b60fb105ef98401a71",
+  "kod": 69,
+  "nazwa": "1.16.1",
+  "plik": "klawiatura-kx-1.16.1-69.apk",
+  "sha256": "0b1da8b3d2111a8aaa9bfd343885ae2a504a63e7bf2d6a5a2340ca1024bf5b7c",
   "zmiany": [
-    "Same cyfry: w polach na liczbę, kod BLIK, PIN, telefon i datę klawiatura od razu otwiera się z dużymi cyframi, a w zwykłych polach z literami.",
-    "Klawisz „.-”: jedno stuknięcie to kropka, dwa szybkie to minus.",
-    "Rozmiar w procentach: suwaki, plus i minus, a po stuknięciu w procent wpisujesz liczbę.",
-    "Przy przeciąganiu ramki nad klawiaturą widać, ile to procent.",
-    "Szklane przełączniki z wersji 1.15 zostają."
+    "Przełączniki w ustawieniach mają znowu dawny rozmiar. Szkło po dotknięciu i przeciąganie zostają."
   ]
 }
