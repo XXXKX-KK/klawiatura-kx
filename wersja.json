@@ -1,11 +1,14 @@
 {
-  "kod": 62,
-  "nazwa": "1.13.1",
-  "plik": "klawiatura-kx-1.13.1-62.apk",
-  "sha256": "30d509ee6485e2b7cb3eae9d2f3ba3ce9ab7cb702769eee9beef9bb87943a617",
+  "kod": 65,
+  "nazwa": "1.14",
+  "plik": "klawiatura-kx-1.14-65.apk",
+  "sha256": "152b436f22e429bce0f15a9a74dd9ce77f5fdd2f833579e27f3535c312cbb78d",
   "zmiany": [
-    "Krótszy opis kolorów w ustawieniach schowka.",
-    "Od wersji 1.13 ekran „Rozmiar”: przeciągasz niebieskie uchwyty i klawiatura robi się wyższa, niższa albo węższa. Kółkiem na środku ustawisz ją wyżej albo z boku, a „Resetuj” przywraca zwykły rozmiar.",
-    "Od wersji 1.13 poprawione tworzenie motywu: przewinięta lista kolorów, kształtów i efektów nie zakrywa już klawiatury ani przycisków."
+    "„xd” zmienia się w „XD”, tak samo NFZ, GPS i inne skróty. Wolisz małe? Skasuj zaraz po zmianie, a zapamięta.",
+    "Zapamiętuje, jak piszesz: wielkie litery, nazwiska i swoje zwroty.",
+    "Nowy ekran „Moje słowa”: widać, czego się nauczyła, można dodać i skasować słowo.",
+    "Można wczytać słownik osobisty z Gboarda.",
+    "„Myślę ze” dalej poprawia się na „że”, nawet gdy często piszesz „ze”.",
+    "Klawiatura nie staje za nisko tuż po aktualizacji."
   ]
 }
